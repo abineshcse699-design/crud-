@@ -1,0 +1,92 @@
+
+
+
+
+<div class="container">
+
+  <!-- Employee List Section -->
+  <div class="employee-list">
+    <div class="header">Employee List</div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Sr No</th>
+          <th>Name</th>
+          <th>Contact No</th>
+          <th>Email-Id</th>
+          <th colspan="2">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (item of employeeList; track $index) {
+          <tr>
+            <td>{{ $index + 1 }}</td>
+            <td>{{ item.name }}</td>
+            <td>{{ item.contactNo }}</td>
+            <td>{{ item.emailId }}</td>
+            <td><button class="but1" (click)="onedit(item)">Edit</button></td>
+            <td><button class="but2" (click)="ondelete(item.empId)">Delete</button></td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <!-- New Employee Form -->
+  <div class="employee-form">
+    <div class="header">Employee Form</div>
+
+    <form [formGroup]="employeeForm">
+
+      <label>Name</label>
+      <input type="text" formControlName="name" />
+
+      <div class="row">
+        <div>
+          <label>Email-Id</label>
+          <input type="email" formControlName="emailId" />
+        </div>
+
+        <div>
+          <label>Contact No</label>
+          <input type="text" formControlName="contactNo" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>City</label>
+          <input type="text" formControlName="city" />
+        </div>
+
+        <div>
+          <label>State</label>
+          <input type="text" formControlName="state" />
+        </div>
+      </div>
+
+      <label>Pin Code</label>
+      <input type="text" formControlName="pincode" />
+
+      <label>Address</label>
+      <textarea rows="3" formControlName="address"></textarea>
+
+      <div class="buttons">
+
+        <button type="reset" class="reset">Reset</button>
+
+        @if (employeeForm.controls['empId'].value == 1) {
+          <button type="button" class="save" (click)="onsave()">Save Employee</button>
+        } @else {
+          <button type="button" class="save1" (click)="onupdate()">Update Employee</button>
+        }
+
+      </div>
+
+    </form>
+
+    <router-outlet></router-outlet>
+  </div>
+</div>

@@ -1,0 +1,116 @@
+/* Main wrapper */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Left table section */
+.employee-list {
+  width: 65%;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.header {
+  background: #0d6630;
+  padding: 12px;
+  color: white;
+  font-size: 18px;
+  border-radius: 6px 6px 0 0;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  font-weight: bold;
+}
+
+/* Right form section */
+.employee-form {
+  width: 35%;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding-bottom: 15px;
+}
+
+form {
+  padding: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row div {
+  flex: 1;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+
+}
+
+.reset {
+  padding: 15px 28px;
+  background: #7a7a7a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+
+}
+
+.save {
+  padding: 8px 18px;
+  background: #0d6630;
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
+
+.but1{
+  padding: 10px 20px;
+  background-color: red;
+  border-radius: 10px;
+}
+.but2{
+  padding: 10px 20px;
+  background-color:green;
+  border-radius: 10px;
+}
+.save1 button{
+  background-color: blueviolet;
+}
+
+
+
